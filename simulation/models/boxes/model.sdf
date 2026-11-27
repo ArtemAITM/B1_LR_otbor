@@ -1,0 +1,150 @@
+<?xml version="1.0"?>
+            <sdf version="1.5">
+                <model name="boxes">
+                    <static>true</static>
+                    
+            <link name="cargo_0">
+                <pose>2.579 0.595 0.1 0 0 0</pose>
+
+                <collision name="collision_0">
+                    <geometry>
+                <mesh>
+                    <uri>meshes/triangle.obj</uri>
+                    <scale>0.24 0.24 0.2</scale>
+                </mesh>
+            </geometry>
+                </collision>
+
+                <visual name="visual_0">
+                    <geometry>
+                <mesh>
+                    <uri>meshes/triangle.obj</uri>
+                    <scale>0.24 0.24 0.2</scale>
+                </mesh>
+            </geometry>
+                    <material>
+                        <ambient>0 1 0 1</ambient>
+                        <diffuse>0 1 0 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+            <link name="cargo_1">
+                <pose>0.461 2.518 0.13 0 0 0</pose>
+
+                <collision name="collision_1">
+                    <geometry><cylinder><radius>0.145</radius><length>0.26</length></cylinder></geometry>
+                </collision>
+
+                <visual name="visual_1">
+                    <geometry><cylinder><radius>0.145</radius><length>0.26</length></cylinder></geometry>
+                    <material>
+                        <ambient>1 0 0 1</ambient>
+                        <diffuse>1 0 0 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+            <link name="cargo_2">
+                <pose>4.481 0.533 0.13 0 0 0</pose>
+
+                <collision name="collision_2">
+                    <geometry><box><size>0.3 0.3 0.26</size></box></geometry>
+                </collision>
+
+                <visual name="visual_2">
+                    <geometry><box><size>0.3 0.3 0.26</size></box></geometry>
+                    <material>
+                        <ambient>0 0 1 1</ambient>
+                        <diffuse>0 0 1 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+            <link name="cargo_3">
+                <pose>0.433 1.568 0.135 0 0 0</pose>
+
+                <collision name="collision_3">
+                    <geometry>
+                <mesh>
+                    <uri>meshes/triangle.obj</uri>
+                    <scale>0.28 0.28 0.27</scale>
+                </mesh>
+            </geometry>
+                </collision>
+
+                <visual name="visual_3">
+                    <geometry>
+                <mesh>
+                    <uri>meshes/triangle.obj</uri>
+                    <scale>0.28 0.28 0.27</scale>
+                </mesh>
+            </geometry>
+                    <material>
+                        <ambient>1 1 0 1</ambient>
+                        <diffuse>1 1 0 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+            <link name="cargo_4">
+                <pose>0.445 3.402 0.125 0 0 0</pose>
+
+                <collision name="collision_4">
+                    <geometry><cylinder><radius>0.14</radius><length>0.25</length></cylinder></geometry>
+                </collision>
+
+                <visual name="visual_4">
+                    <geometry><cylinder><radius>0.14</radius><length>0.25</length></cylinder></geometry>
+                    <material>
+                        <ambient>0 1 0 1</ambient>
+                        <diffuse>0 1 0 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+            <link name="cargo_5">
+                <pose>3.477 4.571 0.135 0 0 0</pose>
+
+                <collision name="collision_5">
+                    <geometry><box><size>0.26 0.26 0.27</size></box></geometry>
+                </collision>
+
+                <visual name="visual_5">
+                    <geometry><box><size>0.26 0.26 0.27</size></box></geometry>
+                    <material>
+                        <ambient>1 0 0 1</ambient>
+                        <diffuse>1 0 0 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+            <link name="cargo_6">
+                <pose>4.557 5.466 0.13 0 0 0</pose>
+
+                <collision name="collision_6">
+                    <geometry>
+                <mesh>
+                    <uri>meshes/triangle.obj</uri>
+                    <scale>0.25 0.25 0.26</scale>
+                </mesh>
+            </geometry>
+                </collision>
+
+                <visual name="visual_6">
+                    <geometry>
+                <mesh>
+                    <uri>meshes/triangle.obj</uri>
+                    <scale>0.25 0.25 0.26</scale>
+                </mesh>
+            </geometry>
+                    <material>
+                        <ambient>0 0 1 1</ambient>
+                        <diffuse>0 0 1 1</diffuse>
+                    </material>
+                </visual>
+            </link>
+        
+                </model>
+            </sdf>
+        

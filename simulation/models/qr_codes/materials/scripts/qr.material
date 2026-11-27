@@ -1,0 +1,46 @@
+
+            material QR/qr_0
+            {
+                technique
+                {
+                    pass
+                    {
+                        lighting off
+                        texture_unit
+                        {
+                            texture qr_0.png
+                        }
+                    }
+                }
+            }
+            
+            material QR/qr_1
+            {
+                technique
+                {
+                    pass
+                    {
+                        lighting off
+                        texture_unit
+                        {
+                            texture qr_1.png
+                        }
+                    }
+                }
+            }
+            
+            material QR/qr_2
+            {
+                technique
+                {
+                    pass
+                    {
+                        lighting off
+                        texture_unit
+                        {
+                            texture qr_2.png
+                        }
+                    }
+                }
+            }
+            
