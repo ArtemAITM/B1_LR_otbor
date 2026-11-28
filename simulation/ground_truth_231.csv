@@ -1,0 +1,11 @@
+type,label,x,y
+cargo,blue_cylinder,3.455,0.42,0.25,0.28
+cargo,yellow_square,5.011,5.495,0.25,0.28
+cargo,green_triangle,3.829,4.522,0.25,0.28
+cargo,red_cylinder,0.569,0.567,0.25,0.28
+cargo,blue_square,5.643,0.573,0.25,0.28
+cargo,yellow_triangle,3.532,2.416,0.25,0.28
+qr,CNT-2701,3.437,1.445,0.388,0.05
+qr,CNT-2374,5.436,6.46,0.31,0.05
+qr,CNT-0948,3.379,3.562,0.367,0.05
+qr,CNT-7646,1.598,5.434,0.305,0.05

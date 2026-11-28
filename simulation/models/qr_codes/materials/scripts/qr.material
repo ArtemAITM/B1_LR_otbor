@@ -44,3 +44,33 @@
                 }
             }
             
+            material QR/qr_3
+            {
+                technique
+                {
+                    pass
+                    {
+                        lighting off
+                        texture_unit
+                        {
+                            texture qr_3.png
+                        }
+                    }
+                }
+            }
+            
+            material QR/qr_4
+            {
+                technique
+                {
+                    pass
+                    {
+                        lighting off
+                        texture_unit
+                        {
+                            texture qr_4.png
+                        }
+                    }
+                }
+            }
+            
