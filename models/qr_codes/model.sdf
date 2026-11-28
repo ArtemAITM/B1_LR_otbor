@@ -1,0 +1,208 @@
+<?xml version="1.0"?>
+            <sdf version="1.5">
+                <model name="qr_codes">
+                    <static>true</static>
+                    
+        <link name="qr_0">
+            <pose>4.428 1.418 0.025 0 0 0</pose>
+
+            <collision name="collision_0">
+                <geometry>
+                    <box>
+                        <size>0.339 0.339 0.05</size>
+                    </box>
+                </geometry>
+            </collision>
+
+            <visual name="body_0">
+                <geometry>
+                    <box>
+                        <size>0.339 0.339 0.05</size>
+                    </box>
+                </geometry>
+            </visual>
+
+            <visual name="visual_marker_0">
+                <pose>0 0 0.0251 0 0 0</pose>
+                <cast_shadows>false</cast_shadows>
+
+                <geometry>
+                    <plane>
+                        <normal>0 0 1</normal>
+                        <size>0.339 0.339</size>
+                    </plane>
+                </geometry>
+
+                <material>
+                    <script>
+                        <uri>model://qr_codes/materials/scripts</uri>
+                        <uri>model://qr_codes/materials/textures</uri>
+                        <name>QR/qr_0</name>
+                    </script>
+                </material>
+            </visual>
+        </link>
+        
+        <link name="qr_1">
+            <pose>5.503 2.429 0.025 0 0 0</pose>
+
+            <collision name="collision_1">
+                <geometry>
+                    <box>
+                        <size>0.389 0.389 0.05</size>
+                    </box>
+                </geometry>
+            </collision>
+
+            <visual name="body_1">
+                <geometry>
+                    <box>
+                        <size>0.389 0.389 0.05</size>
+                    </box>
+                </geometry>
+            </visual>
+
+            <visual name="visual_marker_1">
+                <pose>0 0 0.0251 0 0 0</pose>
+                <cast_shadows>false</cast_shadows>
+
+                <geometry>
+                    <plane>
+                        <normal>0 0 1</normal>
+                        <size>0.389 0.389</size>
+                    </plane>
+                </geometry>
+
+                <material>
+                    <script>
+                        <uri>model://qr_codes/materials/scripts</uri>
+                        <uri>model://qr_codes/materials/textures</uri>
+                        <name>QR/qr_1</name>
+                    </script>
+                </material>
+            </visual>
+        </link>
+        
+        <link name="qr_2">
+            <pose>3.527 5.434 0.025 0 0 0</pose>
+
+            <collision name="collision_2">
+                <geometry>
+                    <box>
+                        <size>0.361 0.361 0.05</size>
+                    </box>
+                </geometry>
+            </collision>
+
+            <visual name="body_2">
+                <geometry>
+                    <box>
+                        <size>0.361 0.361 0.05</size>
+                    </box>
+                </geometry>
+            </visual>
+
+            <visual name="visual_marker_2">
+                <pose>0 0 0.0251 0 0 0</pose>
+                <cast_shadows>false</cast_shadows>
+
+                <geometry>
+                    <plane>
+                        <normal>0 0 1</normal>
+                        <size>0.361 0.361</size>
+                    </plane>
+                </geometry>
+
+                <material>
+                    <script>
+                        <uri>model://qr_codes/materials/scripts</uri>
+                        <uri>model://qr_codes/materials/textures</uri>
+                        <name>QR/qr_2</name>
+                    </script>
+                </material>
+            </visual>
+        </link>
+        
+        <link name="qr_3">
+            <pose>0.561 2.434 0.025 0 0 0</pose>
+
+            <collision name="collision_3">
+                <geometry>
+                    <box>
+                        <size>0.326 0.326 0.05</size>
+                    </box>
+                </geometry>
+            </collision>
+
+            <visual name="body_3">
+                <geometry>
+                    <box>
+                        <size>0.326 0.326 0.05</size>
+                    </box>
+                </geometry>
+            </visual>
+
+            <visual name="visual_marker_3">
+                <pose>0 0 0.0251 0 0 0</pose>
+                <cast_shadows>false</cast_shadows>
+
+                <geometry>
+                    <plane>
+                        <normal>0 0 1</normal>
+                        <size>0.326 0.326</size>
+                    </plane>
+                </geometry>
+
+                <material>
+                    <script>
+                        <uri>model://qr_codes/materials/scripts</uri>
+                        <uri>model://qr_codes/materials/textures</uri>
+                        <name>QR/qr_3</name>
+                    </script>
+                </material>
+            </visual>
+        </link>
+        
+        <link name="qr_4">
+            <pose>3.404 6.582 0.025 0 0 0</pose>
+
+            <collision name="collision_4">
+                <geometry>
+                    <box>
+                        <size>0.346 0.346 0.05</size>
+                    </box>
+                </geometry>
+            </collision>
+
+            <visual name="body_4">
+                <geometry>
+                    <box>
+                        <size>0.346 0.346 0.05</size>
+                    </box>
+                </geometry>
+            </visual>
+
+            <visual name="visual_marker_4">
+                <pose>0 0 0.0251 0 0 0</pose>
+                <cast_shadows>false</cast_shadows>
+
+                <geometry>
+                    <plane>
+                        <normal>0 0 1</normal>
+                        <size>0.346 0.346</size>
+                    </plane>
+                </geometry>
+
+                <material>
+                    <script>
+                        <uri>model://qr_codes/materials/scripts</uri>
+                        <uri>model://qr_codes/materials/textures</uri>
+                        <name>QR/qr_4</name>
+                    </script>
+                </material>
+            </visual>
+        </link>
+        
+                </model>
+            </sdf>
+            

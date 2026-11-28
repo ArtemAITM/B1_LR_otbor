@@ -1,0 +1,99 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+    <model name="platform">
+
+        <static>false</static>
+        <self_collide>false</self_collide>
+        <allow_auto_disable>false</allow_auto_disable>
+
+        <link name="platform_link">
+
+            <kinematic>true</kinematic>
+            <gravity>false</gravity>
+
+            <inertial>
+                <mass>15.0</mass>
+                <inertia>
+                    <ixx>0.7</ixx>
+                    <iyy>0.7</iyy>
+                    <izz>1.2</izz>
+                    <ixy>0</ixy>
+                    <ixz>0</ixz>
+                    <iyz>0</iyz>
+                </inertia>
+            </inertial>
+
+            <!-- Основная модель платформы -->
+            <visual name="body">
+                <pose>0 0 0 1.57079632679 0 0</pose>
+
+                <geometry>
+                    <mesh>
+                        <uri>model://platform/meshes/tractor.obj</uri>
+                        <scale>4.8 4.8 4.8</scale>
+                    </mesh>
+                </geometry>
+
+            </visual>
+
+            <collision name="platform_collision">
+                <pose>0 0 0.171 0 0 0</pose>
+
+                <geometry>
+                    <box>
+                        <size>0.72 0.70 0.342</size>
+                    </box>
+                </geometry>
+
+                <surface>
+                    <friction>
+                        <ode>
+                            <mu>1.0</mu>
+                            <mu2>1.0</mu2>
+                        </ode>
+                    </friction>
+
+                    <contact>
+                        <ode>
+                            <kp>100000.0</kp>
+                            <kd>100.0</kd>
+                            <max_vel>0.1</max_vel>
+                            <min_depth>0.002</min_depth>
+                        </ode>
+                    </contact>
+                </surface>
+            </collision>
+
+            <!-- ArUco marker ID 120 -->
+            <visual name="aruco_120">
+                <pose>0 0 0.342 0 0 0</pose>
+
+                <geometry>
+                    <plane>
+                        <normal>0 0 1</normal>
+                        <size>0.4 0.4</size>
+                    </plane>
+                </geometry>
+
+                <material>
+                    <script>
+                        <uri>model://platform/materials/scripts</uri>
+                        <uri>model://platform/materials/textures</uri>
+                        <name>Platform/ArUco120</name>
+                    </script>
+                </material>
+            </visual>
+
+        </link>
+
+        <plugin name="planar_move" filename="libgazebo_ros_planar_move.so">
+            <commandTopic>cmd_vel</commandTopic>
+            <odometryTopic>odom</odometryTopic>
+            <odometryFrame>odom</odometryFrame>
+            <odometryRate>20.0</odometryRate>
+            <robotBaseFrame>platform_link</robotBaseFrame>
+        </plugin>
+
+    </model>
+</sdf>
+
