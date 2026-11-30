@@ -28,5 +28,4 @@ for y in range(8):
 with open(path, "w") as f:
     f.write(content)
 
-print(f"Файл {path} успешно перезаписан.")
 
