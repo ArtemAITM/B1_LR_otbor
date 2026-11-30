@@ -99,8 +99,6 @@ class QrGenerator:
         image.save(filepath)
 
     def generate_model(self):
-        (self.model_dir / "materials" / "textures").mkdir(parents=True, exist_ok=True)
-        (self.model_dir / "materials" / "scripts").mkdir(parents=True, exist_ok=True)
         links = ""
         materials = ""
 
