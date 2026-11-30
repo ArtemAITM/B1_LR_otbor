@@ -1,6 +1,7 @@
 import cv2
 from pathlib import Path
 
+
 map_path = Path("/home/clover/catkin_ws/src/clover/aruco_pose/map/map.txt")
 
 with open(map_path, "w") as f:
@@ -11,9 +12,7 @@ with open(map_path, "w") as f:
             f.write(f"{10 * y + x}\t0.3\t{float(x)}\t{float(y)}\t0\t0\t0\t0\n")
 
 
-sdf_path = Path(
-    "/home/clover/catkin_ws/src/clover/clover_simulation/models/aruco_cmit_txt/aruco_model.sdf"
-)
+sdf_path = Path("/home/clover/catkin_ws/src/clover/clover_simulation/models/aruco_cmit_txt/aruco_model.sdf")
 
 content = """<?xml version="1.0"?>
 <sdf version="1.5">
@@ -28,7 +27,7 @@ for y in range(8):
 
         content += f"""
             <visual name="visual_marker_2_{marker_id}">
-                <pose>{float(x)} {float(y)} 0 0 0 0</pose>
+                <pose>{float(x)} {float(y)} 0 0 0 1.57079632679</pose>
                 <cast_shadows>false</cast_shadows>
                 <geometry>
                     <box>
@@ -54,9 +53,7 @@ content += """
 sdf_path.write_text(content, encoding="utf-8")
 
 
-materials_path = Path(
-    "/home/clover/catkin_ws/src/clover/clover_simulation/models/aruco_cmit_txt/materials"
-)
+materials_path = Path("/home/clover/catkin_ws/src/clover/clover_simulation/models/aruco_cmit_txt/materials")
 scripts_path = materials_path / "scripts"
 textures_path = materials_path / "textures"
 
@@ -90,10 +87,16 @@ material_files[0].write_text(content, encoding="utf-8")
 
 
 img = cv2.aruco.generateImageMarker(
-    cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_250), 17, 24
+    cv2.aruco.getPredefinedDictionary(cv2.aruco.DICT_4X4_250),
+    17,
+    24
 )
 
-img = cv2.copyMakeBorder(img, 4, 4, 4, 4, cv2.BORDER_CONSTANT, value=255)
+img = cv2.copyMakeBorder(
+    img, 4, 4, 4, 4,
+    cv2.BORDER_CONSTANT,
+    value=255
+)
 
 cv2.imwrite(str(textures_path / "aruco_marker_2_17.png"), img)
 
@@ -101,22 +104,15 @@ cv2.imwrite(str(textures_path / "aruco_marker_2_17.png"), img)
 p = Path("/home/clover/catkin_ws/src/clover/clover/launch/aruco.launch")
 p.write_text(
     p.read_text()
-    .replace(
-        '<arg name="length" default="0.22"/>', '<arg name="length" default="0.3"/>'
-    )
-    .replace(
-        '<arg name="aruco_map" default="false"/>',
-        '<arg name="aruco_map" default="true"/>',
-    )
-    .replace(
-        '<arg name="aruco_vpe" default="false"/>',
-        '<arg name="aruco_vpe" default="true"/>',
-    )
+    .replace('<arg name="length" default="0.22"/>', '<arg name="length" default="0.3"/>')
+    .replace('<arg name="aruco_map" default="false"/>', '<arg name="aruco_map" default="true"/>')
+    .replace('<arg name="aruco_vpe" default="false"/>', '<arg name="aruco_vpe" default="true"/>')
 )
 
 p = Path("/home/clover/catkin_ws/src/clover/clover/launch/clover.launch")
 p.write_text(
     p.read_text().replace(
-        '<arg name="aruco" default="false"/>', '<arg name="aruco" default="true"/>'
+        '<arg name="aruco" default="false"/>',
+        '<arg name="aruco" default="true"/>'
     )
 )
