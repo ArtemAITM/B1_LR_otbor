@@ -3,7 +3,7 @@
   <model name="dark_grey_cylinder">
     <static>true</static>
     <link name="link">
-      <pose>2.45 4.54 1.75 0 0 0</pose>
+      <pose>2.5 4.0 1.75 0 0 0</pose>
 
       <collision name="collision">
         <geometry>
