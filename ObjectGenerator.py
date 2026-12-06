@@ -82,7 +82,7 @@ class ObjectGenerator:
             shape = shapes[i % len(shapes)]
 
             size = self.rng.randint(23, 30) / 100
-            height = self.rng.randint(10, 30) / 100
+            height = self.rng.randint(11, 29) / 100
             x, y = self.generate_position(positions, occupied_cells)
 
             cargo.append(
@@ -141,11 +141,11 @@ class ObjectGenerator:
         with open(filename, "w", newline="", encoding="utf-8") as file:
             writer = csv.writer(file)
 
-            writer.writerow(["type", "label", "x", "y", "s", "h"])
+            writer.writerow(["type", "label", "x", "y"])
 
             for obj in self.objects:
                 writer.writerow(
-                    [obj["type"], obj["label"], obj["x"], obj["y"], obj["s"], obj["h"]]
+                    [obj["type"], obj["label"], obj["x"], obj["y"]]
                 )
 
     def print_objects(self):
@@ -159,6 +159,4 @@ class ObjectGenerator:
                 f'{obj["label"]:15} | '
                 f'x={obj["x"]:6.3f} | '
                 f'y={obj["y"]:6.3f} | '
-                f's={obj["s"]} | '
-                f'h={obj["h"]}'
             )

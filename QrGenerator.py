@@ -1,4 +1,3 @@
-
 import qrcode
 from pathlib import Path
 
@@ -8,6 +7,13 @@ class QrGenerator:
     def __init__(self, codes, models_dir):
         self.qrs = codes
         self.model_dir = Path(models_dir) / "qr_codes"
+        self._ensure_directories()
+
+    def _ensure_directories(self):
+        textures_dir = self.model_dir / "materials" / "textures"
+        scripts_dir = self.model_dir / "materials" / "scripts"
+        textures_dir.mkdir(parents=True, exist_ok=True)
+        scripts_dir.mkdir(parents=True, exist_ok=True)
 
     def generate_sdf_part(self, ind, qr):
         x, y = qr["x"], qr["y"]
@@ -67,6 +73,7 @@ class QrGenerator:
                         texture_unit
                         {{
                             texture qr_{ind}.png
+                            filtering none
                         }}
                     }}
                 }}
@@ -80,16 +87,16 @@ class QrGenerator:
             / "textures"
             / f"qr_{ind}.png"
         )
-
+        
         code = qrcode.QRCode(
-            version=None,
-            error_correction=qrcode.constants.ERROR_CORRECT_H,
-            box_size=16,
-            border=4
+            version=1,
+            error_correction=qrcode.constants.ERROR_CORRECT_L,
+            box_size=20,
+            border=2
         )
 
-        code.add_data(qr["label"])
-        code.make(fit=True)
+        code.add_data(str(qr["label"]))
+        code.make(fit=False)
 
         image = code.make_image(
             fill_color="black",
@@ -127,4 +134,3 @@ class QrGenerator:
         )
 
         material_path.write_text(materials, encoding="utf-8")
-
