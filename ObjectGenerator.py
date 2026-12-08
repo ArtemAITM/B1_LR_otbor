@@ -4,7 +4,7 @@ import qrcode
 
 
 class ObjectGenerator:
-    SAFE_VARIANT = 0.1
+    SAFE_VARIANT = 0.25
     POLE_ZONE = (2.0, 4.0, 3.0, 5.0)
 
     COLORS = ["red", "green", "blue", "yellow"]
