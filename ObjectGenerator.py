@@ -1,14 +1,12 @@
 import random
 import csv
-import qrcode
-
 
 class ObjectGenerator:
     SAFE_VARIANT = 0.25
     POLE_ZONE = (2.0, 4.0, 3.0, 5.0)
 
     COLORS = ["red", "green", "blue", "yellow"]
-    SHAPES = ["square", "cylinder", "triangle"]
+    SHAPES = ["square", "circle", "triangle"]
 
     ROWS = [
         (0.5, 8.5, 0.5),
